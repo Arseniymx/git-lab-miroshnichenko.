@@ -28,4 +28,4 @@ feature/lab-update. После проверки изменения переда�
 
 Файл .gitignore исключает временные файлы Python,
 виртуальные окружения и настройки редакторов.
-CONFLICT_DEMO: BASE
+CONFLICT_DEMO: VERSION_A
